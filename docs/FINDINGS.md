@@ -3,6 +3,7 @@
 What was measured: `sql/analysis.sql` (goals 1–5) and `ab_test.py` (goal 6).
 Data: `bank_proj` in PostgreSQL, 1.84 million rows, 10 000 customers,
 period 09.2024 – 08.2026.
+The dashboard for goals 1–5 is built in Power BI, screenshot: `img.png`.
 
 ---
 
@@ -141,6 +142,8 @@ because push increases app activity.
 |---|---|---|---|---|
 | mobile-active (n = 967) | **29.5%** | 19.3% | 24.3% | **+10.2 pp**, p = 0.001 |
 | others (n = 1 572) | 25.5% | 27.3% | 20.8% | −1.8 pp, p = 0.49 |
+
+![Standing order update rate by variant and mobile activity](ab_test.png)
 
 One limitation: the split by delivery is not a randomised comparison any more.
 Delivery depends on marketing consent and on the email address. So these
